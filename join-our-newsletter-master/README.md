@@ -2,14 +2,14 @@
 
 ---
 
-- Nombre:
-- Número de Control:
+- Nombre: Maria Jose Guerrero Rios
+- Número de Control: 23151341
 
 ---
 
 ## 📌 Descripción
 (Escribe aquí en qué consiste tu proyecto de forma breve)
-
+Este programa lo que hace es pedir un email el cual tiene un boton para subscribirse ahora 
 ---
 
 ## 🚀 Tecnologías utilizadas
@@ -26,3 +26,5 @@ Deploy: [Pega aquí el deploy de GitHub Pages]
 
 ## 📝 Reflexión
 (Escribe aquí unas líneas sobre lo que aprendiste, las dificultades que tuviste y cómo las solucionaste)
+A mi lo que mas se me dificulta es al momento de utilizar el div el section ya que todavia no se utilizar muy bien y lo solucione moviendo varias veces 
+Aprendi un poco mas de como utilizar el section el div y las aprtes donde utilice [type="email"]
